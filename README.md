@@ -20,31 +20,39 @@ npm install
 npm run dev
 ```
 
-Use in your own project
+## Use in your own project
 
 Glyph Flow is intentionally simple and easy to reuse.
 
+### 1. Copy files
+
 Copy these files into your React project:
 
+```
 src/GlyphFlow.tsx
 src/glyph-flow.css
+```
 
-Then import and use the component:
+### 2. Import and use
 
+```tsx
 import { GlyphFlow } from "./GlyphFlow";
 import "./glyph-flow.css";
 
 export default function Page() {
-return <GlyphFlow />;
+  return;
 }
+```
 
-Customization
+### 3. Customization
 
 You can adjust the visual density and scale using CSS variables:
 
+```css
 :root {
---cols: 96;
---rows: 36;
---font-size: 14px;
---cell-size: 15px;
+  --cols: 96;
+  --rows: 36;
+  --font-size: 14px;
+  --cell-size: 15px;
 }
+```
