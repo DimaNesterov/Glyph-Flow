@@ -1,0 +1,36 @@
+:root {
+  --cell-size: 15px;
+  --font-size: 14px;
+  --cols: 96;
+  --rows: 36;
+}
+
+.glyphflow-container {
+  position: relative;
+  margin: 0 auto;
+  user-select: none;
+}
+
+.glyphflow-layer {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  white-space: pre;
+  letter-spacing: 0;
+  font:
+    400 var(--font-size) / 1.2 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    "Liberation Mono",
+    monospace;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --cols: 40;
+    --rows: 22;
+    --font-size: 12px;
+    --cell-size: 14px;
+  }
+}
